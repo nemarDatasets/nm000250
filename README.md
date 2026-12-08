@@ -4,6 +4,10 @@
 
 Class for Dreyer2023 dataset management. MI dataset.
 
+## Correction (2026-12-07): participant 13, run 6 removed
+
+The source file `A13_R6_onlineT.gdf` of the authors' archive (Zenodo, [10.5281/zenodo.8089820](https://doi.org/10.5281/zenodo.8089820) and its two earlier versions) contains the EEG of participant 14's third run (`A14_R3_onlineT.gdf`) under a different label sequence. The run was removed from this deposit on 2026-12-07: `sub-13/ses-0/eeg/sub-13_ses-0_task-imagery_acq-R6online_run-5_*` with its row in `sub-13_ses-0_scans.tsv`, and `sourcedata/sub-13/eeg/sub-13_task-R6online_eeg.edf` with its entry in `sourcedata/sourcedata_provenance.json`. Participant 13 now has five runs (200 trials). Participant 14's run 3 (`sub-14/ses-0/eeg/sub-14_ses-0_task-imagery_acq-R3online_run-2_*` and `sourcedata/sub-14/eeg/sub-14_task-R3online_eeg.edf`) is unchanged. Versions up to v1.0.5 still contain the removed run.
+
 ## Dataset Overview
 
 - **Code**: Dreyer2023

@@ -8,8 +8,8 @@
  "license": "CC-BY-4.0",
  "doi": "10.1038/s41597-023-02445-z",
  "naming": "upstream_filenames_restored",
- "n_files": 521,
- "total_bytes": 7517293677,
+ "n_files": 520,
+ "total_bytes": 7502455191,
  "files": [
   {
    "file": "sub-01/eeg/sub-01_task-R1acquisition_eeg.edf",
@@ -623,14 +623,6 @@
    "file": "sub-13/eeg/sub-13_task-R5online_eeg.edf",
    "bytes": 14838486,
    "sha256": "6c9f836b3a5a0d4a076fdfbe2e2e33eceefca02e055ff9448628ed744166fbe3",
-   "scope": "subject",
-   "how": "data_path",
-   "subject": "13"
-  },
-  {
-   "file": "sub-13/eeg/sub-13_task-R6online_eeg.edf",
-   "bytes": 14838486,
-   "sha256": "e0a36bd7ee21eacdb92a4d86070563c6e878a7c1bd3fb9f9b1fcef0d4141357c",
    "scope": "subject",
    "how": "data_path",
    "subject": "13"
@@ -4182,7 +4174,14 @@
   }
  ],
  "n_subjects_recorded": 87,
- "n_subject_scoped_files": 520,
+ "n_subject_scoped_files": 519,
  "n_dataset_scoped_files": 1,
- "scope_semantics": "Each file carries scope=subject or scope=dataset. scope=subject files have a subject field and belong to that subject alone. scope=dataset files belong to no single subject -- a montage, a README, band or interval definitions -- and are needed whichever subject is fetched. The how field records which rule decided: data_path (moabb returned it for exactly one subject), returned_for_several_subjects, sibling_of_subject_file (a companion such as an EEGLAB .fdt, inherited from a directory whose attributed files all share one subject), or not_returned_by_data_path."
+ "scope_semantics": "Each file carries scope=subject or scope=dataset. scope=subject files have a subject field and belong to that subject alone. scope=dataset files belong to no single subject -- a montage, a README, band or interval definitions -- and are needed whichever subject is fetched. The how field records which rule decided: data_path (moabb returned it for exactly one subject), returned_for_several_subjects, sibling_of_subject_file (a companion such as an EEGLAB .fdt, inherited from a directory whose attributed files all share one subject), or not_returned_by_data_path.",
+ "revisions": [
+  {
+   "date": "2026-12-07",
+   "by": "MOABB maintainers",
+   "change": "removed sub-13/eeg/sub-13_task-R6online_eeg.edf (converted from upstream A13_R6_onlineT.gdf; this file's sha256 e0a36bd7ee21eacdb92a4d86070563c6e878a7c1bd3fb9f9b1fcef0d4141357c, 14838486 bytes): its signal is participant 14's run 3 (A14_R3_onlineT.gdf) under a different label sequence; sub-14/eeg/sub-14_task-R3online_eeg.edf is unchanged"
+  }
+ ]
 }
