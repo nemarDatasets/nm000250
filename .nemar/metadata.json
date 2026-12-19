@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dreyer et al. 2023 — A large EEG database with users' profile information for motor imagery brain-computer interface research",
-  "description": "A large EEG database from 87 healthy participants recorded during a single-day motor imagery brain-computer interface (BCI) experiment. The data are organized into three datasets (A, B, C) that share the same Graz protocol of left- and right-hand motor imagery, with 240 trials per participant (over 20,800 trials in total). It also includes demographic, personality and cognitive-trait information, which supports research on links between user profiles and BCI performance, cross-user machine learning, and user-profile-informed classification.",
-  "methods_description": "Participants performed a Graz protocol motor imagery BCI task with 6 runs: 2 calibration runs with sham feedback and 4 online training runs with real feedback. Each run had 40 trials of 8 s. EEG was recorded with g.USBAmp active electrodes at 512 Hz, using OpenViBE. Online processing used participant-specific most-discriminant frequency band selection (5-35 Hz), a Butterworth filter, CSP and an LDA classifier. Participants also completed questionnaires on demographics, personality (16PF5), cognitive traits, spatial abilities and learning style.",
+  "description": "A large EEG database from 87 healthy participants recorded during a single-day motor imagery brain-computer interface experiment, organized into three datasets (A, B, C) that share one protocol of left- and right-hand motor imagery. Each participant completed 240 trials (120 per class), giving more than 20,800 trials in total. The database includes demographic, personality and cognitive-trait information, and it supports research on the link between user profiles and BCI performance, cross-user machine learning, and profile-informed classification. This version is a MOABB-derived BIDS conversion of the original Zenodo deposit, with participant 13's run 6 removed after a correction.",
+  "methods_description": "EEG was recorded with a g.USBAmp amplifier (g.tec) using 27 active electrodes, plus 3 EOG and 2 EMG channels. The sampling rate was 512 Hz, the reference was the left earlobe, and the ground was FPz. Participants followed the Graz protocol, performing cued left- and right-hand kinesthetic motor imagery with continuous visual feedback in the form of a bar. Stimuli were presented with OpenViBE. Online processing used CSP and bandpower features, LDA classification, and a 5-35 Hz Butterworth filter. A calibration run was followed by online training runs.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,13 +17,18 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "motor imagery"
-    },
-    {
-      "term": "brain-computer interface"
     },
     {
       "term": "BCI illiteracy"
@@ -35,9 +40,7 @@
       "term": "personality profile"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "user profile"
     }
   ],
   "related_identifiers": [
@@ -87,5 +90,5 @@
     ".yaml",
     ".yml"
   ],
-  "source_hash": "da2d2f712d16952f0ebd73aa76ce13bd3c040ee8a4e6e5316242a6fedc627501"
+  "source_hash": "69a0f8ecaf07d84fcc710422a050321642d1adcd585c4a9b2ab17100f93f5437"
 }
